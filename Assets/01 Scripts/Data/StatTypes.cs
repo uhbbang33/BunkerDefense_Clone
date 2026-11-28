@@ -25,7 +25,8 @@ public enum SpecialEffect
     None,
     Steampack,      // 플레이어: N회 공격마다 일정 횟수 동안 피해/공속 증가
     BulletSplit,    // 플레이어: 명중 시 보조탄환 분열
-    // 이후 유닛용 (제우스 와이퍼광선, 테슬라 마비, 눈사람 서리폭발 ...) 을 여기에 추가
+    WiperBeam,      // 제우스: 좌우로 쓸고 지나가는 와이퍼광선 추가
+    // 이후 유닛용 (테슬라 마비, 눈사람 서리폭발 ...) 은 맨 뒤에 추가 (숫자로 저장되므로 순서 변경 금지)
 }
 
 public enum ModifierMode
