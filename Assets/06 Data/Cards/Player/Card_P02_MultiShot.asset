@@ -1,0 +1,30 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b4cb0d0ef488d8c4f99d3ea59c4f8c42, type: 3}
+  m_Name: Card_P02_MultiShot
+  m_EditorClassIdentifier: Assembly-CSharp::UpgradeCard
+  weapon: {fileID: 11400000, guid: a1b2c3d4e5f60718293a4b5c6d7e8f01, type: 2}
+  title: "탄환 증가"
+  description: "탄환 수+1\n피해-15%"
+  icon: {fileID: 0}
+  isPromotion: 0
+  maxPicks: 3
+  prerequisites: []
+  weight: 1
+  modifiers:
+  - stat: 2
+    mode: 0
+    value: 1
+  - stat: 0
+    mode: 1
+    value: -0.15
+  specials: []

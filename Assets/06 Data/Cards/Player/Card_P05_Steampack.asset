@@ -1,0 +1,25 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b4cb0d0ef488d8c4f99d3ea59c4f8c42, type: 3}
+  m_Name: Card_P05_Steampack
+  m_EditorClassIdentifier: Assembly-CSharp::UpgradeCard
+  weapon: {fileID: 11400000, guid: a1b2c3d4e5f60718293a4b5c6d7e8f01, type: 2}
+  title: "스팀팩"
+  description: "70회 공격 동안\n피해+100%\n쿨타임 가속+100%\n450회 공격시 발동"
+  icon: {fileID: 0}
+  isPromotion: 0
+  maxPicks: 1
+  prerequisites: []
+  weight: 1
+  modifiers: []
+  specials:
+  - 1
